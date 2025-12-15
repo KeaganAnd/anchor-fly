@@ -1,0 +1,18 @@
+name: AnchorFly
+main: com.example.anchorfly.AnchorFly
+version: 1.0
+api-version: 1.20
+commands:
+  giveanchor:
+    description: Gives you a custom Flight Anchor
+  setanchor:
+    description: Set a personal flight anchor
+  resetcooldown:
+    description: Reset your anchor placement cooldown
+    usage: /resetcooldown [player]
+permissions:
+  anchorfly.use:
+    default: true
+  anchorfly.admin:
+    default: op
+    description: Allows resetting cooldowns for other players
